@@ -11,3 +11,5 @@
   * Verify that the submission contains appropriate test cases.
   * Verify that the commit message is explicit and is appropriate for the code being changed/added/removed.
 * After code is merged, the committer should make sure any post CI processing was successful.
+
+# Branch guidelines:
