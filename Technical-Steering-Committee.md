@@ -11,10 +11,9 @@ Welcome to the Dent Technical Steering Committee (TSC) Wiki. This page hosts all
 | Member Company  | TSC Voting          | Proxy/Alternate          |
 |-----------------|---------------------|--------------------------|
 | Amazon          | Steve Noble (chair) | Sandeep Nagaraja         |
-| Cumulus         | Roopa Prahbu        | Donald Sharp             |
 | Delta Worldwide | Leander Chang       | Clement Chang            |
 | Marvell         | Moti Nisim          | Yaron & Mickey Rachamim  |
-| Mellanox        | Sagi Rotem          | Moni Levy                |
+| NVIDIA         | Sagi Rotem          | Moni Levy                |
 | EdgeCore        | Deming Liu          | Even Wang                |
 | Wistron         | Alan Yen            | Will Chao                |
 
