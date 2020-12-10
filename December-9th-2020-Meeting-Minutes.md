@@ -22,17 +22,6 @@
    <td> x
    </td>
   </tr>
-  <tr>
-   <td>Cumulus
-   </td>
-   <td>Roopa Prahbu
-   </td>
-   <td>Donald Sharp
-   </td>
-   <td> x
-   </td>
-  </tr>
-  <tr>
    <td>Delta Worldwide
    </td>
    <td>Leander Chang
