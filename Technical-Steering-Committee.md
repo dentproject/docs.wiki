@@ -1,0 +1,19 @@
+## Welcome to the Dent Technical Steering Committee (TSC) Wiki. This page hosts all information associated with the Dent TSC, including meeting schedules, Agendas, and Minutes. To contact the TSC, send an email to the [TSC mailing list](https://lists.dent.dev/g/tsc).
+
+* [Technical Charter](https://dent.dev/wp-content/uploads/sites/93/2020/12/DENT-Project-Technical-Charter-12-08-2020.pdf)
+* [DentOS Documentation](https://github.com/dentproject/dentOS/wiki)
+* TSC Meeting Info
+* * TSC meetings are open to the public and held on Wednesdays at 7 AM Pacific Time USA
+* * https://lists.dent.dev/g/tsc/calendar
+
+**TSC Representatives: **
+
+| Member Company  | TSC Voting          | Proxy/Alternate          |
+|-----------------|---------------------|--------------------------|
+| Amazon          | Steve Noble (chair) | Sandeep Nagaraja         |
+| Cumulus         | Roopa Prahbu        | Donald Sharp             |
+| Delta Worldwide | Leander Chang       | Clement Chang            |
+| Marvell         | Moti Nisim          | Yaron & Mickey Rachamim  |
+| Mellanox        | Sagi Rotem          | Moni Levy                |
+| EdgeCore        | Deming Liu          | Even Wang                |
+| Wistron         | Alan Yen            | Will Chao                |
