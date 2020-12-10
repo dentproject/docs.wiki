@@ -17,3 +17,7 @@ Welcome to the Dent Technical Steering Committee (TSC) Wiki. This page hosts all
 | Mellanox        | Sagi Rotem          | Moni Levy                |
 | EdgeCore        | Deming Liu          | Even Wang                |
 | Wistron         | Alan Yen            | Will Chao                |
+
+
+### TSC Meeting Minutes
+* December 9th 2020 Meeting Minutes
