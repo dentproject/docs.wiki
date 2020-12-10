@@ -19,5 +19,8 @@ Welcome to the Dent Technical Steering Committee (TSC) Wiki. This page hosts all
 | Wistron         | Alan Yen            | Will Chao                |
 
 
+Weekly Meeting Summary
+----------------------
+
 ### TSC Meeting Minutes
 * [December 9th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/December-9th-2020-Meeting-Minutes)
