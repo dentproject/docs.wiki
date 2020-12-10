@@ -6,7 +6,7 @@ Welcome to the Dent Technical Steering Committee (TSC) Wiki. This page hosts all
 * * TSC meetings are open to the public and held on Wednesdays at 7 AM Pacific Time USA
 * * https://lists.dent.dev/g/tsc/calendar
 
-**TSC Representatives: **
+### TSC Representatives:
 
 | Member Company  | TSC Voting          | Proxy/Alternate          |
 |-----------------|---------------------|--------------------------|
