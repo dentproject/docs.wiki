@@ -20,4 +20,4 @@ Welcome to the Dent Technical Steering Committee (TSC) Wiki. This page hosts all
 
 
 ### TSC Meeting Minutes
-* [December 9th 2020 Meeting Minutes] (https://github.com/dentproject/docs/wiki/December-9th-2020-Meeting-Minutes)
+* [December 9th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/December-9th-2020-Meeting-Minutes)
