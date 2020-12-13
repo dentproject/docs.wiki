@@ -4,4 +4,4 @@ Welcome to the Dent Project Wiki! This space is for everyone in the community an
 * [DentOS Documentation](https://github.com/dentproject/dentOS/wiki)
 * [Technical Steering Committee](https://github.com/dentproject/docs/wiki/Technical-Steering-Committee)
 
-Visit the Dent Project website at [dent.dev](http://www.dent.dev)
+Visit the Dent Project website at [dent.dev](http://www.dent.dev )
