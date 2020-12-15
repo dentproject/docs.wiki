@@ -25,7 +25,7 @@ Weekly Meeting Summary
 * [December 9th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/12-09-2020-Meeting-Minutes)
 * [December 2nd 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/12-02-2020-Meeting-Minutes)
 * [November 25th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/11-25-2020-Meeting-Minutes)
-* [November 25th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/11-18-2020-Meeting-Minutes)
+* [November 18th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/11-18-2020-Meeting-Minutes)
 * [November 11th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/11-11-2020-Meeting-Minutes)
 * [November 04th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/11-04-2020-Meeting-Minutes)
 * [October 28th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/10-28-2020-Meeting-Minutes)
