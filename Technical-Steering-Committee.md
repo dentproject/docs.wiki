@@ -22,9 +22,9 @@ Weekly Meeting Summary
 ----------------------
 
 ### TSC Meeting Minutes
-* [December 9th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/12-9-2020-Meeting-Minutes)
-* [December 2nd 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/December-2nd-2020-Meeting-Minutes)
-* [November 25th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/November-25th-2020-Meeting-Minutes)
+* [December 9th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/12-09-2020-Meeting-Minutes)
+* [December 2nd 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/12-02-2020-Meeting-Minutes)
+* [November 25th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/11-25-2020-Meeting-Minutes)
 * [November 25th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/11-18-2020-Meeting-Minutes)
 * [November 11th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/11-11-2020-Meeting-Minutes)
 * [November 04th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/11-04-2020-Meeting-Minutes)
