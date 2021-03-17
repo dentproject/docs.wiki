@@ -1,3 +1,7 @@
+# General GitHub Workflow:
+
+* https://docs.releng.linuxfoundation.org/en/latest/best-practices.html#github-workflow
+
 # Guidelines for contributors:
 
 * Each code submission should include an issue identifier number to reference what is being addressed by this change.
