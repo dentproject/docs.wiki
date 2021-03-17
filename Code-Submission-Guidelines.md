@@ -2,7 +2,7 @@
 
 * Each code submission should include an issue identifier number to reference what is being addressed by this change.
 * Each code submission that includes new code branches must include automated test cases to exercise the new code branches added.
-* TBD -> code specific guidelines.
+* Commits should be signed and DCO approved. More information on how to setup your GPG keys: https://docs.releng.linuxfoundation.org/en/latest/gpg.html 
 
 # Guidelines for committers/PTL:
 
