@@ -4,6 +4,7 @@
 * Each code submission that includes new code branches must include automated test cases to exercise the new code branches added.
 * Commits should be signed and DCO approved. More information on how to setup your GPG keys: https://docs.releng.linuxfoundation.org/en/latest/gpg.html
 * Commits should be rebased into the latest branch's HEAD.
+* Additionally, we recommend the following Best Practices: https://docs.releng.linuxfoundation.org/en/latest/best-practices.html
 
 # Guidelines for committers/PTL:
 
