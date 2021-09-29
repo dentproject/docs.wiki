@@ -33,6 +33,6 @@ Weekly Meeting Summary
 * [October 14th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/11-14-2020-Meeting-Minutes)
 * [October 07th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/11-07-2020-Meeting-Minutes)
 
-*Latest minutes are available in the following google doc: 
-https://docs.google.com/document/d/1NMOwvN7RF5m73ShYziNDJgt0Gk9ElQiY32day56Ik24/edit#heading=h.4z0mi772myq4 
+* [Latest minutes are available in the following google doc (2021 minutes)] (https://docs.google.com/document/d/1NMOwvN7RF5m73ShYziNDJgt0Gk9ElQiY32day56Ik24/edit#heading=h.4z0mi772myq4) 
+
 
