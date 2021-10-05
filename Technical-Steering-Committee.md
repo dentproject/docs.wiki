@@ -24,8 +24,8 @@ Weekly Meeting Summary
 ### TSC Meeting Minutes
 * [Latest minutes are available in the following google doc (2021 weekly minutes)](https://docs.google.com/document/d/1NMOwvN7RF5m73ShYziNDJgt0Gk9ElQiY32day56Ik24/edit#heading=h.4z0mi772myq4)
 
-#### Archived minutes
-* [October 07th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/11-07-2020-Meeting-Minutes) 
+#### Archived minutes 
+* [December 20th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/12-20-2020-Meeting-Minutes)
 * [December 9th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/12-09-2020-Meeting-Minutes)
 * [December 2nd 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/12-02-2020-Meeting-Minutes)
 * [November 25th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/11-25-2020-Meeting-Minutes)
@@ -35,6 +35,7 @@ Weekly Meeting Summary
 * [October 28th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/10-28-2020-Meeting-Minutes)
 * [October 21st 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/11-21-2020-Meeting-Minutes)
 * [October 14th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/11-14-2020-Meeting-Minutes)
+* [October 07th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/11-07-2020-Meeting-Minutes)
 
 
 
