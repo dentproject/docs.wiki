@@ -1,0 +1,23 @@
+
+
+- Approve Previous minutes
+- Today's Agenda
+     - Board meeting today
+- Standing Agenda Items
+     - Build System - Needs to be company independent (under a foundation)
+     - How to properly replace ONLP with Kernel Drivers and Linux Applications
+     - Sartura is providing kernel drivers and support for the tn48m
+ - Setup Github Wiki / Project Dent Repos / Document Code Submission Guidelines 
+ - Testing working group
+     -   Needs working dentOS public image
+- Feature Working group
+     -   
+- Upstream Working Group
+      -   
+- New Feature Requests
+      -   Need updated builder(s)
+- New Agenda Items
+      -  Need to move meeting minutes into Wiki
+- PR Review
+- Meeting Summary
+      -  
