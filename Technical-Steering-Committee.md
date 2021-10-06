@@ -25,6 +25,16 @@ Weekly Meeting Summary
 * [Latest minutes are available in the following google doc (2021 weekly minutes)](https://docs.google.com/document/d/1NMOwvN7RF5m73ShYziNDJgt0Gk9ElQiY32day56Ik24/edit#heading=h.4z0mi772myq4)
 
 #### Archived minutes 
+
+* [March 17th 2021 Meeting Minutes](https://github.com/dentproject/docs/wiki/03-17-2021-Meeting-Minutes)
+* [March 10th 2021 Meeting Minutes](https://github.com/dentproject/docs/wiki/03-10-2021-Meeting-Minutes)
+* [March 3rd 2021 Meeting Minutes](https://github.com/dentproject/docs/wiki/03-03-2021-Meeting-Minutes)
+* [February 24th 2021 Meeting Minutes](https://github.com/dentproject/docs/wiki/02-24-2021-Meeting-Minutes)
+* [February 17th 2021 Meeting Minutes](https://github.com/dentproject/docs/wiki/02-17-2021-Meeting-Minutes)
+* [January 27th 2021 Meeting Minutes](https://github.com/dentproject/docs/wiki/01-27-2021-Meeting-Minutes)
+* [January 20th 2021 Meeting Minutes](https://github.com/dentproject/docs/wiki/01-20-2021-Meeting-Minutes)
+* [January 13th 2021 Meeting Minutes](https://github.com/dentproject/docs/wiki/01-13-2021-Meeting-Minutes)
+* [January 6th 2021 Meeting Minutes](https://github.com/dentproject/docs/wiki/01-06-2021-Meeting-Minutes)
 * [December 20th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/12-20-2020-Meeting-Minutes)
 * [December 9th 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/12-09-2020-Meeting-Minutes)
 * [December 2nd 2020 Meeting Minutes](https://github.com/dentproject/docs/wiki/12-02-2020-Meeting-Minutes)
