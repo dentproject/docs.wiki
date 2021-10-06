@@ -27,6 +27,7 @@ Weekly Meeting Summary
 #### Archived minutes 
 
 * [October 6th 2021 Meeting Minutes](https://github.com/dentproject/docs/wiki/10-06-2021-Meeting-Minutes)
+* [September 29th 2021 Meeting Minutes](https://github.com/dentproject/docs/wiki/09-29-2021-Meeting-Minutes)
 * [March 17th 2021 Meeting Minutes](https://github.com/dentproject/docs/wiki/03-17-2021-Meeting-Minutes)
 * [March 10th 2021 Meeting Minutes](https://github.com/dentproject/docs/wiki/03-10-2021-Meeting-Minutes)
 * [March 3rd 2021 Meeting Minutes](https://github.com/dentproject/docs/wiki/03-03-2021-Meeting-Minutes)
